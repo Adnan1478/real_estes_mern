@@ -1,0 +1,290 @@
+/* Base Styles */
+.admin-dashboard {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f8f9fa;
+  color: #333333;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background-color: #ffffff;
+  padding: 20px 0;
+  position: fixed;
+  height: 100%;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  transition: width 0.3s ease;
+  z-index: 1000;
+  border-right: 1px solid #dee2e6;
+}
+
+/* Main Content with Split Layout */
+.main-content.manage-layout {
+  margin-left: 250px; /* Space for sidebar */
+  padding: 30px 30px 30px 60px; /* Increased left padding for margin from sidebar */
+  width: calc(100% - 250px); /* Full width minus sidebar */
+  overflow-y: auto;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: row; /* Explicitly enforce horizontal layout */
+  align-items: flex-start; /* Align items at the top */
+  gap: 30px;
+  min-height: calc(100vh - 60px); /* Adjust for padding */
+  flex-wrap: nowrap; /* Prevent wrapping unless necessary */
+  max-width: 100%; /* Ensure it doesn't exceed viewport */
+  box-sizing: border-box; /* Include padding in width calculation */
+}
+
+.left-section {
+  flex: 0 0 70%; /* Fixed 40% width of the remaining area */
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #dee2e6;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  min-width: 0; /* Prevent overflow */
+  overflow-x: auto; /* Handle wide tables */
+}
+
+/* Right side takes the rest */
+.right-section {
+  flex: 1; /* Takes the remaining 60% */
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #dee2e6;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  max-height: calc(100vh - 100px); /* Prevent overflow */
+  overflow-y: auto; /* Scrollable if content exceeds */
+}
+/* Dashboard Header */
+.dashboard-header {
+  margin-bottom: 20px;
+}
+
+.dashboard-title {
+  font-size: 2.5rem;
+  margin: 0 0 10px 0;
+  color: #333333;
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #6c757d;
+  font-weight: 400;
+  max-width: 600px;
+}
+
+/* Table Styles */
+.products-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  table-layout: fixed; /* Ensure consistent column widths */
+  max-width: 100%; /* Prevent table from exceeding container */
+}
+
+.products-table th,
+.products-table td {
+  padding: 12px;
+  text-align: left;
+  color: #333333;
+  font-weight: 500;
+  border-bottom: 1px solid #dee2e6;
+  word-wrap: break-word; /* Handle long text */
+}
+
+.products-table th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+}
+
+.products-table td {
+  vertical-align: middle;
+}
+
+/* Form Styles */
+.edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 5px;
+  color: #333333;
+}
+
+.form-group input {
+  padding: 10px;
+  border: 1px solid #dee2e6;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: border-color 0.2s ease;
+  width: 100%; /* Full width within form group */
+}
+
+.form-group input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.checkbox-group {
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
+.checkbox-group input {
+  width: auto;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+/* Button Styles */
+.action-btn {
+  padding: 8px 16px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  background-color: #007bff;
+  color: #ffffff;
+  min-width: 80px; /* Consistent button width */
+}
+
+.action-btn:hover {
+  background-color: #0056b3;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  color: #ffffff;
+}
+
+.delete-btn:hover {
+  background-color: #c82333;
+}
+
+.add-btn {
+  padding: 12px 25px;
+  margin-top: 20px;
+  background-color: #28a745;
+  border: none;
+  border-radius: 5px;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 120px; /* Consistent button width */
+}
+
+.add-btn:hover {
+  background-color: #218838;
+}
+
+/* Loading and Error States */
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #333333;
+  font-size: 1.5rem;
+  font-weight: 500;
+  background-color: #f8f9fa;
+}
+
+.error {
+  color: #dc3545;
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 20px;
+  padding: 10px;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  border-radius: 5px;
+  width: fit-content;
+}
+
+/* Media Queries */
+@media (max-width: 1024px) {
+  .main-content.manage-layout {
+    flex-direction: column;
+    padding-left: 30px; /* Reset left padding for smaller screens */
+  }
+  .left-section {
+    flex: none;
+    width: 100%;
+  }
+  .right-section {
+    flex: none;
+    width: 100%;
+    position: static;
+    max-height: none;
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 200px;
+  }
+  .main-content {
+    margin-left: 200px;
+    width: calc(100% - 200px);
+    padding: 20px;
+  }
+  .dashboard-title {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    padding: 10px 0;
+  }
+  .main-content {
+    margin-left: 0;
+    width: 100%;
+    padding: 15px;
+  }
+  .dashboard-title {
+    font-size: 1.5rem;
+  }
+  .products-table th,
+  .products-table td {
+    padding: 8px;
+    font-size: 0.9rem;
+  }
+  .add-btn {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+}

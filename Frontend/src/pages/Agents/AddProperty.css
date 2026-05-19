@@ -1,0 +1,414 @@
+/* AddProperty.css - Updated for alignment, height/width adjustments to match image and dashboard styles */
+/* Assumes integration with AgentPage.css for base .main-content, .dashboard-header, etc. */
+
+.add-property-content {
+  padding: 1rem 0;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.dashboard-header {
+  margin-bottom: 2rem;
+  padding: 0 1rem;
+}
+
+.page-title {
+  font-size: 1.8rem;
+  margin: 0 0 0.5rem 0;
+  color: #1a202c;
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  color: #718096;
+  font-weight: 400;
+  max-width: 100%;
+  margin: 0;
+}
+
+/* Manage Layout - Adjusted for better alignment and spacing like in image */
+.manage-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Balanced 50/50 split for table and form */
+  gap: 2rem;
+  align-items: start;
+  padding: 0 1rem;
+  max-width: 1400px; /* Constrain width to match image proportions */
+  margin: 0 auto;
+}
+
+.left-section {
+  min-width: 0;
+  height: fit-content; /* Adjust height to content, no overflow */
+}
+
+.right-section {
+  position: sticky;
+  top: 1rem; /* Slight sticky for form visibility */
+  height: fit-content;
+  max-height: 90vh; /* Prevent form from exceeding viewport height */
+  overflow-y: auto;
+}
+
+.section-title {
+  font-size: 1.3rem;
+  margin-bottom: 1.5rem;
+  color: #2d3748;
+  font-weight: 700;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #e2e8f0; /* Thicker border for emphasis */
+}
+
+/* Properties Table - Styled to match dashboard's My References table */
+.properties-table-container {
+  background: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  max-height: 500px; /* Limit height to fit image proportions */
+  overflow-y: auto;
+}
+
+.properties-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.properties-table th {
+  background-color: #f7fafc;
+  font-weight: 600;
+  color: #4a5568;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05rem;
+  padding: 1rem;
+  border-bottom: 2px solid #e2e8f0;
+  text-align: left;
+}
+
+.properties-table td {
+  padding: 1rem;
+  text-align: left;
+  color: #2d3748;
+  font-weight: 500;
+  border-bottom: 1px solid #e2e8f0;
+  word-break: break-word;
+  max-width: 200px; /* Adjust for better wrapping */
+  overflow-wrap: break-word;
+}
+
+.properties-table tr:hover {
+  background-color: #f7fafc;
+}
+
+.properties-table tr:last-child td {
+  border-bottom: none;
+}
+
+.table-cell {
+  max-width: 250px; /* Increased for title wrapping like in image */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.no-data {
+  text-align: center;
+  color: #a0aec0;
+  font-style: italic;
+  padding: 3rem 1rem;
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* Status Badge - Compact and colored like in image */
+.status-badge {
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px; /* More rounded for modern look */
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: capitalize;
+  display: inline-block;
+  min-width: 60px;
+  text-align: center;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.status-badge.available {
+  background-color: #c6f6d5;
+  color: #22543d;
+}
+
+.status-badge.sold {
+  background-color: #fed7d7;
+  color: #742a2a;
+}
+
+.status-badge.rented {
+  background-color: #bee3f8;
+  color: #2c5282;
+}
+
+/* Form Styles - Adjusted widths, heights, and spacing for image alignment */
+.add-property-form {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  height: fit-content;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.form-section {
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #f1f5f9; /* Subtle section divider */
+}
+
+.form-section h3 {
+  font-size: 1.1rem;
+  margin: 0 0 1.2rem 0;
+  color: #2d3748;
+  font-weight: 700;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.form-group {
+  margin-bottom: 1.2rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: #4a5568;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.required {
+  color: #e53e3e;
+  font-size: 0.85rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  color: #2d3748;
+  background-color: #ffffff;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.form-group textarea {
+  min-height: 90px;
+  resize: vertical;
+  max-height: 150px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #3182ce;
+  box-shadow: 0 0 0 3px rgba(49, 130, 206, 0.1);
+}
+
+/* Form Row - Adjusted grid for better mobile/desktop balance */
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); /* Tighter columns for image fit */
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.5rem;
+}
+
+.checkbox-group input[type="checkbox"] {
+  width: auto;
+  margin: 0;
+}
+
+/* Image Previews - Compact grid like in image */
+.image-preview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.image-preview {
+  width: 100%;
+  height: 100px; /* Reduced height for compactness */
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #e2e8f0;
+}
+
+/* Form Actions - Full width, balanced buttons */
+.form-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.submit-btn,
+.cancel-btn {
+  padding: 0.9rem 1.5rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  flex: 1;
+  height: 45px; /* Fixed height for alignment */
+}
+
+.submit-btn {
+  background-color: #3182ce;
+  color: #ffffff;
+}
+
+.submit-btn:hover:not(:disabled) {
+  background-color: #2c5aa0;
+}
+
+.submit-btn:disabled {
+  background-color: #a0aec0;
+  cursor: not-allowed;
+}
+
+.cancel-btn {
+  background-color: #e2e8f0;
+  color: #4a5568;
+}
+
+.cancel-btn:hover {
+  background-color: #cbd5e0;
+}
+
+/* Error and Loading - Consistent with dashboard */
+.error {
+  background-color: #fed7d7;
+  color: #c53030;
+  padding: 0.8rem 1rem;
+  border-radius: 6px;
+  border: 1px solid #feb2b2;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.retry-btn {
+  background: none;
+  border: 1px solid #3182ce;
+  color: #3182ce;
+  padding: 0.3rem 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  margin-left: 1rem;
+}
+
+.retry-btn:hover {
+  background-color: #3182ce;
+  color: #ffffff;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  color: #2d3748;
+  font-size: 1.1rem;
+  font-weight: 600;
+  background-color: #f8fafc;
+  border-radius: 8px;
+  margin: 2rem 0;
+}
+
+/* Responsive Design - Adjusted for image-like behavior on smaller screens */
+@media (max-width: 1024px) {
+  .manage-layout {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 0 0.5rem;
+  }
+  .right-section {
+    position: static;
+    max-height: none;
+  }
+  .properties-table td,
+  .properties-table th {
+    padding: 0.8rem;
+  }
+  .form-row {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .manage-layout {
+    padding: 0;
+    gap: 1rem;
+  }
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  .properties-table td,
+  .properties-table th {
+    padding: 0.6rem;
+    font-size: 0.85rem;
+  }
+  .form-actions {
+    flex-direction: column;
+  }
+  .submit-btn,
+  .cancel-btn {
+    width: 100%;
+  }
+  .image-preview-grid {
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  }
+  .image-preview {
+    height: 80px;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-title {
+    font-size: 1.5rem;
+  }
+  .properties-table td,
+  .properties-table th {
+    padding: 0.5rem;
+    font-size: 0.8rem;
+  }
+  .add-property-form {
+    padding: 1rem;
+  }
+  .form-section h3 {
+    font-size: 1rem;
+  }
+}

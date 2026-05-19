@@ -1,0 +1,162 @@
+/* Define theme variables for consistency */
+:root {
+  --primary-blue: #007BFF;
+  --dark-blue: #0056B3;
+  --danger-red: #DC3545;
+  --dark-red: #C82333;
+  --white: #FFFFFF;
+  --black: #000000;
+  --dark-gray: #333333;
+  --medium-gray: #666666;
+  --light-gray: #F8F9FA;
+  --border-gray: #DDDDDD;
+  --hover-light-blue: #E7F1FF;
+  --table-header-bg: var(--primary-blue);
+  --table-header-text: var(--white);
+  --shadow-color: rgba(0, 0, 0, 0.1);
+  --transition-time: 0.3s ease;
+}
+
+/* Container for sidebar and main content */
+.approve-properties-container {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--white);
+}
+
+/* Main content area */
+.approve-properties-page {
+  flex-grow: 1;
+  padding: 120px; /* Consistent with other pages */
+  box-sizing: border-box;
+  margin-left: 260px; /* Space for sidebar */
+  color: var(--black);
+  overflow-y: auto; /* Allow scrolling if content overflows */
+}
+
+/* Dashboard title */
+.dashboard-title {
+  font-size: 2rem;
+  color: var(--dark-gray);
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* Table wrapper for responsiveness */
+.table-wrapper {
+  overflow-x: auto;
+  border-radius: 5px;
+  box-shadow: 0 2px 8px var(--shadow-color);
+  background-color: var(--white);
+}
+
+/* Properties table */
+.properties-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.properties-table th,
+.properties-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-gray);
+  color: var(--black);
+  transition: background-color var(--transition-time);
+}
+
+.properties-table th {
+  background-color: var(--table-header-bg);
+  color: var(--table-header-text);
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.properties-table tr:nth-child(even) {
+  background-color: var(--light-gray);
+}
+
+.properties-table tr:hover {
+  background-color: var(--hover-light-blue);
+}
+
+/* Action buttons */
+.approve-btn,
+.decline-btn {
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color var(--transition-time), transform var(--transition-time);
+  margin-right: 8px;
+}
+
+.approve-btn {
+  background-color: var(--primary-blue);
+  color: var(--white);
+}
+
+.approve-btn:hover {
+  background-color: var(--dark-blue);
+  transform: translateY(-1px);
+}
+
+.decline-btn {
+  background-color: var(--danger-red);
+  color: var(--white);
+}
+
+.decline-btn:hover {
+  background-color: var(--dark-red);
+  transform: translateY(-1px);
+}
+
+/* Loading state */
+.loading {
+  text-align: center;
+  font-size: 1.2rem;
+  color: var(--medium-gray);
+  margin-top: 50px;
+}
+
+/* Error message */
+.error {
+  color: var(--danger-red);
+  text-align: center;
+  margin: 20px 0;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+/* No pending properties message */
+.no-pending {
+  text-align: center;
+  color: var(--medium-gray);
+  font-size: 1.1rem;
+  margin-top: 20px;
+}
+
+/* Media query for responsiveness */
+@media (max-width: 768px) {
+  .approve-properties-page {
+    padding: 60px 20px;
+    margin-left: 0; /* Collapse sidebar on small screens if needed */
+  }
+
+  .properties-table th,
+  .properties-table td {
+    padding: 10px;
+    font-size: 0.9rem;
+  }
+
+  .approve-btn,
+  .decline-btn {
+    padding: 6px 12px;
+    font-size: 0.9rem;
+  }
+}

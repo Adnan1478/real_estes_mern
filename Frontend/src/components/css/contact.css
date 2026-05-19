@@ -1,0 +1,138 @@
+/* Contact Hero */
+.contact-hero {
+  /* background: url('/images/contact-bg.jpg') center/cover no-repeat; optional background image */
+  background-color: #0a1a2f; /* fallback */
+  color: white;
+  text-align: center;
+  padding: 5rem 2rem;
+  position: relative;
+}
+
+.contact-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6); /* overlay */
+}
+
+.contact-hero h1,
+.contact-hero p {
+  position: relative;
+  z-index: 1;
+}
+
+.contact-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.contact-hero p {
+  font-size: 1.2rem;
+  color: #d0d8e0;
+}
+
+/* Contact Section Layout */
+.contact-section {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  padding: 4rem 2rem;
+  max-width: 1100px;
+  margin: auto;
+}
+
+@media (min-width: 768px) {
+  .contact-section {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Contact Info */
+.contact-info {
+  background: #1b2b45;
+  padding: 2rem;
+  border-radius: 12px;
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.contact-info h2 {
+  margin-bottom: 1rem;
+  font-size: 1.6rem;
+  color: #ffffff;
+}
+
+.contact-info p {
+  color: #a0b4c8;
+  margin-bottom: 1rem;
+}
+
+.contact-info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.contact-info li {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  color: #d0d8e0;
+}
+
+/* Contact Form */
+.contact-form {
+  background: #1b2b45;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  display: flex;
+  flex-direction: column;
+  color: white;
+}
+
+.contact-form h2 {
+  margin-bottom: 1.5rem;
+  font-size: 1.6rem;
+  color: #ffffff;
+}
+
+.contact-form input,
+.contact-form textarea {
+  margin-bottom: 1rem;
+  padding: 0.8rem;
+  border: 1px solid #2e3b55;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #0a1a2f;
+  color: white;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #a0b4c8;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #1d4ed8;
+  box-shadow: 0 0 5px rgba(29, 78, 216, 0.5);
+}
+
+/* Button */
+.contact-form button {
+  padding: 0.8rem;
+  border: none;
+  border-radius: 25px;
+  background: white;
+  color: #0a1a2f;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.contact-form button:hover {
+  background: #1d4ed8;
+  color: white;
+}

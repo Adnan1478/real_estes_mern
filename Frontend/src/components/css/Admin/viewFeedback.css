@@ -1,0 +1,69 @@
+.feedback-container {
+  display: flex;
+}
+
+.feedback-page {
+  padding: 120px; /* Match main-content padding */
+  box-sizing: border-box;
+  background-color: #f9f9f9;
+  min-height: calc(100vh - 60px); /* Adjust based on header/footer height */
+  font-family: 'Arial', sans-serif;
+  flex-grow: 1;
+  margin-left: 260px; /* Match sidebar width for layout */
+  width: 100%; /* Ensure full width */
+}
+
+.dashboard-title { /* Reused from admin-dashboard */
+  font-size: 2rem;
+  color: #454158;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.products-table { /* Reused from admin-dashboard */
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.products-table th,
+.products-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #0e006b;
+}
+
+.products-table th {
+  background-color: #f4f4f4;
+  font-weight: bold;
+}
+
+.products-table tr:hover {
+  background-color: #f5f5f5;
+}
+
+.delete-btn {
+  background-color: #e74c3c; /* Red color for delete */
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.delete-btn:hover {
+  background-color: #c0392b; /* Darker red on hover */
+}
+
+.loading {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #666;
+}
+
+.error {
+  color: #d32f2f;
+  text-align: center;
+  margin: 10px 0;
+}

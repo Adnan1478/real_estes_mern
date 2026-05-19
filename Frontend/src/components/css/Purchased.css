@@ -1,0 +1,112 @@
+.purchased-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f4f7fa;
+  font-family: "Arial", sans-serif;
+}
+
+.purchased-container {
+  flex: 1;
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.purchased-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.purchased-content {
+  overflow-x: auto;
+}
+
+.purchased-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1rem;
+}
+
+.purchased-table th,
+.purchased-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ecf0f1;
+}
+
+.purchased-table th {
+  background-color: #3498db;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.purchased-table td {
+  color: #2c3e50;
+}
+
+.purchased-table tr:hover {
+  background-color: #f1f3f5;
+}
+
+.no-purchases {
+  text-align: center;
+  color: #7f8c8d;
+  font-style: italic;
+}
+
+.purchased-loading,
+.purchased-error {
+  text-align: center;
+  padding: 1rem;
+  color: #e74c3c;
+}
+
+.view-document-btn {
+  background-color: #2ecc71; /* Green color for contrast with table header blue */
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.3s ease;
+  text-align: center;
+  display: inline-block;
+}
+
+.view-document-btn:hover {
+  background-color: #27ae60; /* Darker green on hover */
+}
+
+.purchased-table td:last-child {
+  text-align: center; /* Center-align the action column */
+}
+
+@media (max-width: 768px) {
+  .purchased-container {
+    margin: 1rem;
+    padding: 1rem;
+  }
+
+  .purchased-table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  .purchased-table th,
+  .purchased-table td {
+    min-width: 120px;
+  }
+
+  .view-document-btn {
+    padding: 6px 12px; /* Slightly smaller padding for mobile */
+    font-size: 0.8rem;
+  }
+}

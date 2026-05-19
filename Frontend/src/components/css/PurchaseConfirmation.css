@@ -1,0 +1,219 @@
+.confirmation-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f3f4f6, #e5e7eb);
+  font-family: "Inter", sans-serif;
+}
+
+.confirmation-page.accepted {
+  background: linear-gradient(135deg, #d4f4e2, #e0f7fa); /* Softer celebratory gradient */
+  position: relative;
+  overflow: hidden;
+}
+
+.confirmation-page.accepted::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M50 0 L60 40 L100 50 L60 60 L50 100 L40 60 L0 50 L40 40 Z" fill="rgba(255, 215, 0, 0.1)"/></svg>') repeat;
+  opacity: 0.2;
+  animation: confetti-bg 5s linear infinite;
+}
+
+@keyframes confetti-bg {
+  0% { background-position: 0 0; }
+  100% { background-position: 100px 100px; }
+}
+
+.confirmation-container {
+  flex: 1;
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.confirmation-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #1e293b;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-family: "Playfair Display", serif;
+  animation: fadeIn 0.6s ease-out;
+}
+
+.confirmation-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.confirmation-date {
+  font-size: 1rem;
+  color: #64748b;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.confirmation-subtitle {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 1rem;
+  font-family: "Playfair Display", serif;
+}
+
+.documents {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.document-card {
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.document-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.document-card-accepted {
+  border: 1px solid #4ade80;
+  background: #f0fdf4;
+  box-shadow: 0 4px 12px rgba(34, 197, 94, 0.2);
+}
+
+.document-card-accepted:hover {
+  box-shadow: 0 6px 20px rgba(34, 197, 94, 0.3);
+}
+
+.document-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 0.75rem;
+}
+
+.document-card p {
+  font-size: 0.95rem;
+  color: #475569;
+  margin: 0.25rem 0;
+}
+
+.document-note {
+  font-size: 0.85rem;
+  color: #64748b;
+  margin-top: 0.75rem;
+  font-style: italic;
+}
+
+.document-note-accepted {
+  color: #16a34a;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 0.95rem;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+  100% { transform: scale(1); }
+}
+
+.confirmation-summary {
+  text-align: center;
+  padding: 1.5rem;
+  background: #f9fafb;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+}
+
+.confirmation-summary p {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #ef4444;
+  margin-bottom: 1.5rem;
+}
+
+.continue-btn {
+  background: linear-gradient(135deg, #3b82f6, #60a5fa);
+  color: #ffffff;
+  border: none;
+  padding: 0.875rem 2.5rem;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.continue-btn:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  box-shadow: 0 6px 20px rgba(59, 130, 246, 0.4);
+}
+
+.confirmation-error {
+  text-align: center;
+  padding: 2rem;
+  font-size: 1.2rem;
+  color: #ef4444;
+  background: #fee2e2;
+  border-radius: 8px;
+  max-width: 600px;
+  margin: 2rem auto;
+}
+
+.confirmation-error button {
+  margin-top: 1rem;
+  padding: 0.5rem 1.5rem;
+  background: #3b82f6;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (max-width: 768px) {
+  .confirmation-container {
+    margin: 1rem;
+    padding: 1.25rem;
+  }
+
+  .confirmation-title {
+    font-size: 2rem;
+  }
+
+  .confirmation-subtitle {
+    font-size: 1.5rem;
+  }
+
+  .document-card {
+    padding: 1rem;
+  }
+
+  .continue-btn {
+    width: 100%;
+    padding: 0.75rem;
+  }
+}
