@@ -8,11 +8,9 @@ Real Estate Web Application is a full-stack web project that allows users to bro
 - User registration and login
 - Browse available properties
 - Search properties by location, price, and category
-- View property details
-- View property images
+- View property
 - Contact property owner / agent
 - Save or shortlist favorite properties
-- Responsive design for mobile and desktop
 
 ### Admin / Owner Features
 - Add new property listings
